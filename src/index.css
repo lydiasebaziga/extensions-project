@@ -150,10 +150,10 @@ button {
   border-radius: 999px;
   cursor: pointer;
 }
-
+/* 
 .selected:hover {
-  background-color: var(rgb(146, 27, 27));
-}
+  background-color: var(--red-700);
+} */
 
 .card3 button.selected {
   background: var(--red-700);
